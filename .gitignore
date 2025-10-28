@@ -1,15 +1,33 @@
-*.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-.DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
+# Android/IntelliJ/Android Studio
+.gradle/
 local.properties
+/.idea/
+/build/
+/app/build/
+**/build/
+
+# Gradle
+.gradle
+build/
+
+# Kotlin
+*.iml
+
+# Keystore
+*.jks
+*.keystore
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Android Studio
+captures/
+.externalNativeBuild/
+
+# Others
+.gradle-cache/
+.cxx/
+/local.properties
+.idea/
+*.log
