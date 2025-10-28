@@ -2,7 +2,6 @@ package com.example.stepcounter.data.entity
 
 import androidx.room.Entity
 import androidx.room.PrimaryKey
-import java.util.Date
 
 @Entity(tableName = "steps") //indica que esta clase será una tabla llamada steps.
 data class StepEntry(
